@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Golden Outer Chip Ring -->
+    <path
+        android:pathData="M54,54m-32,0a32,32 0,1 1,64 0a32,32 0,1 1,-64 0"
+        android:strokeWidth="4"
+        android:strokeColor="#D4AF37"
+        android:fillColor="#1C1C1C" />
+    <!-- Chip Inner Gold Circle -->
+    <path
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFD700"
+        android:fillColor="#0A321A" />
+    <!-- Spokes of the poker chip -->
+    <path android:pathData="M54,22 L54,26 M54,82 L54,86 M22,54 L26,54 M82,54 L86,54" android:strokeWidth="3" android:strokeColor="#D4AF37" />
+    <path android:pathData="M31.4,31.4 L34.2,34.2 M73.8,73.8 L76.6,76.6 M31.4,76.6 L34.2,73.8 M73.8,31.4 L76.6,34.2" android:strokeWidth="3" android:strokeColor="#D4AF37" />
+
+    <!-- Center Ace of Spades Symbol -->
+    <path
+        android:pathData="M54,40 C51.5,44 45,48 45,53 C45,57.5 48.5,59 51.5,57 C53,56 53.5,55.5 54,56.5 C54.5,55.5 55,56 56.5,57 C59.5,59 63,57.5 63,53 C63,48 56.5,44 54,40 Z"
+        android:fillColor="#FFD700" />
+    <path
+        android:pathData="M54,52 L51,62 L57,62 Z"
+        android:fillColor="#FFD700" />
+</vector>

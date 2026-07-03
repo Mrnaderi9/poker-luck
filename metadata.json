@@ -1,0 +1,6 @@
+{
+  "name": "Poker Master",
+  "description": "Texas Hold'em Poker Game with an AI Coach, In-App Purchase simulation, and Ad Monetization model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
